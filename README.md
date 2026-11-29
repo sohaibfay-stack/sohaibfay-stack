@@ -97,9 +97,9 @@ Trilingual (EN · FR · AR) monitoring platform for digital-economy taxation in 
 
 - Verified, sourced entries with legal status (draft → adopted → in force)
 - Country × topic comparison matrix, alerts, digital-dirham timeline
-- CSV export, source sheets, daily automated watch
+- CSV export, downloadable source sheets, favourites
 
-[![Open](https://img.shields.io/badge/Open_observatory-0F4C45?style=for-the-badge&logo=databricks&logoColor=white)](https://claude.ai/artifact/13WNwZeJpJop91LP21BzFZ)
+[![Open](https://img.shields.io/badge/Open_observatory-0F4C45?style=for-the-badge&logo=databricks&logoColor=white)](https://sohaibfay-stack.github.io/digital-tax-observatory/) [![Code](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/sohaibfay-stack/digital-tax-observatory)
 
 </td>
 <td width="50%" valign="top">
@@ -112,10 +112,10 @@ Interactive trilingual dashboard tracking online payments by Moroccans since 202
 `e-payments` `CMI` `Bank Al-Maghrib` `fintech` `data viz`
 
 - Time series and breakdowns from official reports
-- Monthly automated data refresh
+- Hand-built animated SVG charts with tooltips
 - Arabic · French · English interface
 
-[![Open](https://img.shields.io/badge/Open_dashboard-0A66C2?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://claude.ai/artifact/28uzD3snj1AH3iN3QoL18T)
+[![Open](https://img.shields.io/badge/Open_dashboard-0A66C2?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://sohaibfay-stack.github.io/morocco-digital-payments/) [![Code](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/sohaibfay-stack/morocco-digital-payments)
 
 </td>
 </tr>
