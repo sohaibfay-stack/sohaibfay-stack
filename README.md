@@ -31,6 +31,10 @@ focus:
   - OECD/G20 Pillar One & Pillar Two
   - EU digital tax rules
   - Effectiveness indicators for digital tax regulation
+education:
+  - Master's: Legislation and the Work of Constitutional Institutions
+  - Bachelor's (Licence): Public Law
+  - Specialized Technician Diploma: IT Development
 background:  IT technician & programmer  →  public-law researcher
 languages:   { arabic: native, french: professional, english: professional }
 open_to:     [ research collaboration, tax policy, legal-tech, legislative drafting ]
@@ -76,13 +80,67 @@ flowchart LR
 
 </details>
 
-<details>
-<summary><b>Publications: topics</b></summary>
+---
 
-- Digital public procurement
-- Tax policy, the balance of payments and foreign-exchange reserves
+### 🛰️ Projects: live observatories
 
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧾 Digital Taxation Observatory
+**مرصد جباية الاقتصاد الرقمي**
+
+Trilingual (EN · FR · AR) monitoring platform for digital-economy taxation in **Morocco, France, the US, Japan, Türkiye, China** and international bodies (OECD, UN).
+
+`finance laws` `DST` `VAT on remote services` `crypto-assets` `e-invoicing` `digital dirham`
+
+- Verified, sourced entries with legal status (draft → adopted → in force)
+- Country × topic comparison matrix, alerts, digital-dirham timeline
+- CSV export, source sheets, daily automated watch
+
+[![Open](https://img.shields.io/badge/Open_observatory-0F4C45?style=for-the-badge&logo=databricks&logoColor=white)](https://claude.ai/artifact/13WNwZeJpJop91LP21BzFZ)
+
+</td>
+<td width="50%" valign="top">
+
+#### 💳 Moroccan Online Payments Dashboard
+**لوحة متابعة المدفوعات الإلكترونية بالمغرب**
+
+Interactive trilingual dashboard tracking online payments by Moroccans since 2021: CMI figures, Bank Al-Maghrib reports, international sources and crypto-payment indicators.
+
+`e-payments` `CMI` `Bank Al-Maghrib` `fintech` `data viz`
+
+- Time series and breakdowns from official reports
+- Monthly automated data refresh
+- Arabic · French · English interface
+
+[![Open](https://img.shields.io/badge/Open_dashboard-0A66C2?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://claude.ai/artifact/28uzD3snj1AH3iN3QoL18T)
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🎓 Education
+
+```text
+├── PhD candidate · Public Law ················ Mohammed V University in Rabat   [in progress]
+├── Master's · Legislation and the Work of Constitutional Institutions
+├── Bachelor's (Licence) · Public Law
+└── Specialized Technician Diploma · IT Development
+```
+
+---
+
+### 📚 Publications
+
+| # | Title | العنوان |
+|:-:|---|---|
+| 01 | *16 March: the story of the dahir that revealed the true nature of the 2011 Constitution* | 16 مارس: قصة الظهير الذي أظهر حقيقة دستور 2011 |
+| 02 | *What's new in the digital portal for public procurement* | جديد البوابة الرقمية للصفقات العمومية |
+| 03 | *The relationship between tax policy, foreign-exchange reserves and the balance of payments* | العلاقة بين السياسة الضريبية واحتياطي الصرف وميزان الأداءات |
 
 ---
 
