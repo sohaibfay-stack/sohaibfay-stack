@@ -1,0 +1,106 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0F4C45,50:13695F,100:0A66C2&text=Sohaib%20Sarif&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Public%20Law%20%C3%97%20Digital%20Economy%20%C3%97%20Technology&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Sohaib Sarif"/>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sohaib-sarif"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=13695F&center=true&vCenter=true&width=720&lines=PhD+Candidate+in+Public+Law;Taxation+of+the+Digital+Economy;VAT+on+non-resident+digital+services+(Art.+115+bis+CGI);OECD%2FG20+Pillar+One+%26+Pillar+Two;Bridging+law+%26+technology" alt="Typing SVG"/></a>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sohaib--sarif-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sohaib-sarif)
+[![Email](https://img.shields.io/badge/Email-sohaibfay%40gmail.com-0F4C45?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sohaibfay@gmail.com)
+![Location](https://img.shields.io/badge/Rabat-Morocco-C1272D?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Open to work](https://img.shields.io/badge/Open%20to%20work-On--site%20%C2%B7%20Hybrid%20%C2%B7%20Remote-2E7D32?style=for-the-badge)
+
+![Profile views](https://komarev.com/ghpvc/?username=sohaibfay-stack&color=13695F&style=flat-square&label=profile+views)
+
+</div>
+
+---
+
+### `$ whoami`
+
+```yaml
+name:        Sohaib Sarif
+role:        Doctoral Researcher, Public Law
+affiliation: Mohammed V University in Rabat
+lab:         Laboratory of Studies and Research in Public Law and Political Science
+             (Faculty of Legal, Economic and Social Sciences, Salé)
+thesis:
+  topic:     Taxation of the digital economy in Morocco
+  status:    final stage before submission
+focus:
+  - VAT on non-resident digital service providers   # Art. 115 bis, General Tax Code
+  - OECD/G20 Pillar One & Pillar Two
+  - EU digital tax rules
+  - Effectiveness indicators for digital tax regulation
+background:  IT technician & programmer  →  public-law researcher
+languages:   { arabic: native, french: professional, english: professional }
+open_to:     [ research collaboration, tax policy, legal-tech, legislative drafting ]
+```
+
+> 🇲🇦 باحث في سلك الدكتوراه في القانون العام، أشتغل على جباية الاقتصاد الرقمي بالمغرب، وعلى الربط بين القانون والتكنولوجيا.
+
+---
+
+### 🧭 Research architecture
+
+```mermaid
+flowchart LR
+    A["Digital economy<br/>platforms · remote services · crypto-assets"] --> B{"Moroccan tax framework"}
+    B --> C["VAT on non-residents<br/>Art. 115 bis CGI"]
+    B --> D["Direct taxation &<br/>market jurisdiction"]
+    I["International standards<br/>OECD/G20 Pillars 1 & 2 · EU rules"] -. comparative analysis .-> B
+    C --> E["Effectiveness indicators"]
+    D --> E
+    E --> F["Legal"]
+    E --> G["Administrative"]
+    E --> H["Technical"]
+```
+
+---
+
+### 💼 Career log
+
+```diff
++ 2021 → now   Doctoral Researcher ·········· Mohammed V University in Rabat
++ 2025         Legal Intern ·················· Ministry of Energy Transition & Sustainable Development
++ 2023 → 2024  Legal Intern, Legislation ····· Ministry of Justice (Directorate of Legislation and Studies)
++ 2022 → 2023  Head of Human Resources ······· Youdicate App
++ 2010 → 2013  IT Technician, Programming ···· Techno Business
+```
+
+<details>
+<summary><b>Ministry of Justice: what I did</b></summary>
+
+- Supported the preparation of files submitted to the Government Council and the Council of Ministers
+- Followed up and coordinated the approval process of draft legislative texts
+- Legal research, case-law analysis and monitoring of legislative developments
+
+</details>
+
+<details>
+<summary><b>Publications: topics</b></summary>
+
+- Digital public procurement
+- Tax policy, the balance of payments and foreign-exchange reserves
+
+</details>
+
+---
+
+### 🧰 Stack of expertise
+
+<div align="center">
+
+![Tax law](https://img.shields.io/badge/Tax_law-0F4C45?style=for-the-badge&logo=bookstack&logoColor=white)
+![Digital economy](https://img.shields.io/badge/Digital_economy-13695F?style=for-the-badge&logo=databricks&logoColor=white)
+![International taxation](https://img.shields.io/badge/International_taxation-0A66C2?style=for-the-badge&logo=globe&logoColor=white)
+![OECD Pillars](https://img.shields.io/badge/OECD_Pillars_1_%26_2-1F3A5F?style=for-the-badge)
+![Legislative drafting](https://img.shields.io/badge/Legislative_drafting-374151?style=for-the-badge&logo=googledocs&logoColor=white)
+![Comparative law](https://img.shields.io/badge/Comparative_law-4B5563?style=for-the-badge)
+![Legal research](https://img.shields.io/badge/Legal_research-6B7280?style=for-the-badge&logo=googlescholar&logoColor=white)
+![Law and technology](https://img.shields.io/badge/Law_%C3%97_Technology-111827?style=for-the-badge&logo=githubcopilot&logoColor=white)
+
+</div>
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0A66C2,50:13695F,100:0F4C45" width="100%" alt=""/>
